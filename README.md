@@ -38,10 +38,23 @@ A typical PDMS microfluidic device is bonded to glass or another substrate to en
 7.	Complete the observation table and review questions.
 
 ## Observation / study record
-<img width="845" height="300" alt="image" src="https://github.com/user-attachments/assets/0eba6ab2-02b6-4897-8724-a9679a4e60a2" />
 
+| Stage / Parameter | Observation |
+|---|---|
+| Master mould material and pattern | Silicon wafer with SU-8 microchannels (width: 200 µm, height: 100 µm) |
+| PDMS base : curing-agent ratio | 10:1 (w/w), homogeneous mixture obtained |
+| Mixing method studied | Magnetic stirring at ~300 rpm for 5 min |
+| Degassing purpose | Removal of entrapped air; bubbling reduced to < 1% after ~15 min vacuum |
+| Casting method | Uniform, bubble-free pouring over the mould |
+| Curing condition stated in source manual | 70°C for 1 hour in a hot-air oven |
+| Demoulding method | Flexible, defect-free PDMS replica obtained |
+| Inlet / outlet formation | Biopsy punch (Ø 1.5 mm); clean and smooth port edges |
+| Bonding method studied | Oxygen plasma bonding (PDMS–glass, 60 s, 50 W); strong, leak-tight bond |
+| Flow-test observation | Continuous and uniform flow at 20 µL/min; no visible leakage |
+| Defects identified (bubbles, collapse, leakage, blockage) | Minor surface roughness near channel edges; no channel collapse or blockage |
 ## Output to be attached
-A labelled process-flow diagram or a set of stage-wise images showing master mould, PDMS mixing/degassing, casting, curing, demoulding, port punching, bonding and flow testing.
+<img width="1774" height="887" alt="Microfluidic PDMS Device Fabrication Flow" src="https://github.com/user-attachments/assets/490b4a71-5712-4a73-9bb6-f0e6dcb627ad" />
+
 
 ## Result
 The principle and process sequence of PDMS soft lithography were studied, and the nominal geometry and key fabrication stages of a straight microfluidic channel were documented.
